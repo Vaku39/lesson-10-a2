@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Box model</title>
+    <style>
+        .box {
+            height: 300px;
+            width: 400px;
+        }
+
+        .first {
+              background-color: red;
+              border: 5px solid blue;
+        }
+
+        .second {
+
+            background-color: yellow;
+            border: 5px solid orange;
+        }
+
+        .third {
+             background-color: green;
+            border: 5px solid darkgreen;
+        }
+
+        .parent{
+             display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="parent">
+        <div class="box first"></div>
+        <div class="box second"></div>
+        <div class="box third"></div>
+    </div>
+
+</body>
+
+</html>
